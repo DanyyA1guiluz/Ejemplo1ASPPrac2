@@ -1,0 +1,38 @@
+﻿/* ===== DISEÑO MINIMALISTA MODERNO ===== */
+
+body {
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    color: #111827;
+}
+
+/* Contenedor principal */
+.container {
+    margin-top: 40px;
+}
+
+/* TextBox */
+input[type=text] {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    width: 250px;
+}
+/* Botón */
+.btn-guardar {
+    background-color: #111827;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+    .btn-guardar:hover {
+        background-color: #374151;
+    }
